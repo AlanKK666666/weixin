@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "id": "three_scene_a_confront_4v3",
+  "name": "红方进攻：对向博弈 4v3（并行子场景A）",
+  "description": "4颗红方进攻星对3颗蓝方普通防御星及1颗蓝方H1；与3v2周期保轨和3v2同向追逃共同组成10红对10蓝的三个并行子场景。",
+  "seed": 20260829,
+  "behavior": "confront",
+  "dt": 10.0,
+  "dt_integ": 1.0,
+  "max_steps": null,
+  "roles": {
+    "attackers": [
+      {
+        "id": "red_a1",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          -480.0,
+          2450.0,
+          180.0
+        ],
+        "velocity": [
+          0.1,
+          -0.25,
+          -0.02
+        ],
+        "fuel": 120.0
+      },
+      {
+        "id": "red_a2",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          -160.0,
+          2750.0,
+          -120.0
+        ],
+        "velocity": [
+          0.04,
+          -0.3,
+          0.03
+        ],
+        "fuel": 120.0
+      },
+      {
+        "id": "red_a3",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          160.0,
+          2750.0,
+          100.0
+        ],
+        "velocity": [
+          -0.04,
+          -0.3,
+          -0.03
+        ],
+        "fuel": 120.0
+      },
+      {
+        "id": "red_a4",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          480.0,
+          2450.0,
+          -180.0
+        ],
+        "velocity": [
+          -0.1,
+          -0.25,
+          0.02
+        ],
+        "fuel": 120.0
+      }
+    ],
+    "defenders": [
+      {
+        "id": "blue_d1",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          -300.0,
+          800.0,
+          180.0
+        ],
+        "velocity": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "fuel": 85.0
+      },
+      {
+        "id": "blue_d2",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          300.0,
+          800.0,
+          -180.0
+        ],
+        "velocity": [
+          0.0,
+          0.05,
+          0.0
+        ],
+        "fuel": 85.0
+      },
+      {
+        "id": "blue_d3",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          0.0,
+          1100.0,
+          0.0
+        ],
+        "velocity": [
+          0.0,
+          0.02,
+          0.0
+        ],
+        "fuel": 85.0
+      }
+    ],
+    "hvt": {
+      "id": "blue_h1",
+      "team": "blue",
+      "role": "blue_hvt",
+      "is_hvt": true,
+      "position": [
+        0.0,
+        -700.0,
+        220.0
+      ],
+      "velocity": [
+        0.0,
+        0.35,
+        -0.03
+      ],
+      "fuel": 50.0
+    }
+  },
+  "limits": {
+    "max_accel": 0.01,
+    "max_impulse": 0.1,
+    "capture_radius": 120.0,
+    "intercept_radius": 45.0,
+    "escape_radius": 9000.0,
+    "max_range": 12000.0,
+    "safety_distance": 150.0
+  },
+  "blue_defense_mode": "formation_guard"
+}

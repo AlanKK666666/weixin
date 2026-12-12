@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "id": "three_scene_c_pursuit_escape_3v2",
+  "name": "红方进攻：同向追逃 3v2（并行子场景C）",
+  "description": "3颗红方追击星对2颗蓝方防御星及1颗主动三维逃逸的蓝方H3。",
+  "seed": 20260828,
+  "behavior": "pursuit_escape",
+  "dt": 10.0,
+  "dt_integ": 1.0,
+  "max_steps": null,
+  "roles": {
+    "attackers": [
+      {
+        "id": "red_a1",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          -260.0,
+          1900.0,
+          120.0
+        ],
+        "velocity": [
+          0.08,
+          -0.4,
+          0.02
+        ],
+        "fuel": 135.0
+      },
+      {
+        "id": "red_a2",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          0.0,
+          2150.0,
+          -120.0
+        ],
+        "velocity": [
+          0.0,
+          -0.45,
+          0.04
+        ],
+        "fuel": 135.0
+      },
+      {
+        "id": "red_a3",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          260.0,
+          1900.0,
+          60.0
+        ],
+        "velocity": [
+          -0.08,
+          -0.4,
+          -0.01
+        ],
+        "fuel": 135.0
+      }
+    ],
+    "defenders": [
+      {
+        "id": "blue_d1",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          -300.0,
+          600.0,
+          180.0
+        ],
+        "velocity": [
+          0.0,
+          -0.2,
+          0.02
+        ],
+        "fuel": 95.0
+      },
+      {
+        "id": "blue_d2",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          300.0,
+          600.0,
+          -180.0
+        ],
+        "velocity": [
+          0.0,
+          -0.2,
+          -0.02
+        ],
+        "fuel": 95.0
+      }
+    ],
+    "hvt": {
+      "id": "blue_h3",
+      "team": "blue",
+      "role": "blue_hvt",
+      "is_hvt": true,
+      "position": [
+        0.0,
+        -650.0,
+        260.0
+      ],
+      "velocity": [
+        0.0,
+        -0.75,
+        0.18
+      ],
+      "fuel": 160.0
+    }
+  },
+  "limits": {
+    "max_accel": 0.01,
+    "max_impulse": 0.1,
+    "capture_radius": 100.0,
+    "intercept_radius": 40.0,
+    "escape_radius": 6500.0,
+    "max_range": 12000.0,
+    "safety_distance": 140.0
+  },
+  "blue_defense_mode": "predictive_intercept"
+}

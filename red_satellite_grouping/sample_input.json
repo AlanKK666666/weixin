@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "frame": "LVLH 相对运动坐标系（x 径向, y 沿迹, z 法向）",
+    "position_unit": "m",
+    "velocity_unit": "m/s",
+    "fuel_unit": "m/s（可用速度增量 Δv 预算）",
+    "note": "示例假设值，联调时替换；坐标系/单位/燃料表示待与宋思远确认"
+  },
+  "reds": [
+    {
+      "sat_id": "R01",
+      "position": [
+        -2000.0,
+        -45000.0,
+        600.0
+      ],
+      "velocity": [
+        0.4,
+        12.0,
+        0.0
+      ],
+      "fuel_dv": 35.0
+    },
+    {
+      "sat_id": "R02",
+      "position": [
+        1200.0,
+        -52000.0,
+        -400.0
+      ],
+      "velocity": [
+        -0.3,
+        13.0,
+        0.1
+      ],
+      "fuel_dv": 38.0
+    },
+    {
+      "sat_id": "R03",
+      "position": [
+        3000.0,
+        -40000.0,
+        300.0
+      ],
+      "velocity": [
+        0.2,
+        10.5,
+        0.0
+      ],
+      "fuel_dv": 33.0
+    },
+    {
+      "sat_id": "R04",
+      "position": [
+        -2500.0,
+        -30000.0,
+        -200.0
+      ],
+      "velocity": [
+        3.0,
+        9.5,
+        -0.1
+      ],
+      "fuel_dv": 36.0
+    },
+    {
+      "sat_id": "R05",
+      "position": [
+        -2000.0,
+        68000.0,
+        300.0
+      ],
+      "velocity": [
+        0.2,
+        5.2,
+        0.0
+      ],
+      "fuel_dv": 30.0
+    },
+    {
+      "sat_id": "R06",
+      "position": [
+        2500.0,
+        132000.0,
+        -300.0
+      ],
+      "velocity": [
+        -0.1,
+        -4.8,
+        0.1
+      ],
+      "fuel_dv": 28.0
+    },
+    {
+      "sat_id": "R07",
+      "position": [
+        -4000.0,
+        76000.0,
+        100.0
+      ],
+      "velocity": [
+        0.3,
+        6.5,
+        0.0
+      ],
+      "fuel_dv": 32.0
+    },
+    {
+      "sat_id": "R08",
+      "position": [
+        -3000.0,
+        175000.0,
+        400.0
+      ],
+      "velocity": [
+        0.2,
+        12.5,
+        0.0
+      ],
+      "fuel_dv": 36.0
+    },
+    {
+      "sat_id": "R09",
+      "position": [
+        1500.0,
+        182000.0,
+        -300.0
+      ],
+      "velocity": [
+        -0.1,
+        10.8,
+        0.1
+      ],
+      "fuel_dv": 34.0
+    },
+    {
+      "sat_id": "R10",
+      "position": [
+        -2500.0,
+        168000.0,
+        200.0
+      ],
+      "velocity": [
+        0.1,
+        11.0,
+        0.0
+      ],
+      "fuel_dv": 38.0
+    }
+  ],
+  "targets": [
+    {
+      "target_id": "H1",
+      "position": [
+        1500.0,
+        0.0,
+        0.0
+      ],
+      "velocity": [
+        0.0,
+        -3.3,
+        0.0
+      ],
+      "fuel_dv": 30.0,
+      "kind": "head_on"
+    },
+    {
+      "target_id": "H2",
+      "position": [
+        0.0,
+        100000.0,
+        0.0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fuel_dv": 60.0,
+      "kind": "hold"
+    },
+    {
+      "target_id": "H3",
+      "position": [
+        -1000.0,
+        200000.0,
+        0.0
+      ],
+      "velocity": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "fuel_dv": 120.0,
+      "kind": "escape"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "A",
+      "name": "对向博弈",
+      "capacity": 4,
+      "target_id": "H1"
+    },
+    {
+      "scene_id": "B",
+      "name": "保持轨道",
+      "capacity": 3,
+      "target_id": "H2"
+    },
+    {
+      "scene_id": "C",
+      "name": "同向追逃",
+      "capacity": 3,
+      "target_id": "H3"
+    }
+  ],
+  "defenders": [
+    {
+      "defender_id": "B01",
+      "scene_id": "A",
+      "position": [
+        -2500.0,
+        5000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B02",
+      "scene_id": "A",
+      "position": [
+        4000.0,
+        9000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B03",
+      "scene_id": "A",
+      "position": [
+        500.0,
+        14000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B04",
+      "scene_id": "B",
+      "position": [
+        -2500.0,
+        96000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B05",
+      "scene_id": "B",
+      "position": [
+        3000.0,
+        104000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B06",
+      "scene_id": "C",
+      "position": [
+        2500.0,
+        205000.0,
+        0.0
+      ]
+    },
+    {
+      "defender_id": "B07",
+      "scene_id": "C",
+      "position": [
+        -4000.0,
+        212000.0,
+        0.0
+      ]
+    }
+  ],
+  "config": {
+    "dynamics": {
+      "mean_motion": 0.0011,
+      "t_min": 300.0,
+      "t_max": 7000.0,
+      "dt": 20.0,
+      "include_arrival_dv": false,
+      "singular_tol": 0.001
+    },
+    "preference": {
+      "w_time": 1.0,
+      "w_match": 2.5,
+      "w_fuel": 0.5,
+      "t_ref": 2000.0,
+      "infeasible_penalty": 3.0,
+      "rho_ref": 80000.0,
+      "v_still": 0.05,
+      "kappa_sigma": 0.5,
+      "head_on_vc": 8.0,
+      "head_on_vc_scale": 3.0,
+      "hold_speed_sigma": 1.0,
+      "hold_vc": 5.0,
+      "hold_vc_sigma": 3.0,
+      "chase_vc": 3.0,
+      "chase_vc_sigma": 3.0,
+      "behind_len": 5000.0
+    },
+    "auction": {
+      "topology": "full",
+      "max_rounds": 60
+    },
+    "coalition": {
+      "sync_weight": 0.3,
+      "max_iters": 200,
+      "tol": 1e-09
+    },
+    "run_baselines": true
+  }
+}

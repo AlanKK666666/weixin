@@ -1,0 +1,3 @@
+{"frame_id": 119, "time_s": 1190.0, "type": "hvt_captured", "scene": "B", "ids": ["R07", "H02"], "distance_m": 116.42610207721565, "event_type": "hvt_captured", "actor_id": "R07", "target_id": "H02", "detail": {"scene": "B", "distance_m": 116.42610207721565}}
+{"frame_id": 139, "time_s": 1390.0, "type": "hvt_captured", "scene": "A", "ids": ["R01", "H01"], "distance_m": 108.9474349317833, "event_type": "hvt_captured", "actor_id": "R01", "target_id": "H01", "detail": {"scene": "A", "distance_m": 108.9474349317833}}
+{"frame_id": 161, "time_s": 1610.0, "type": "hvt_captured", "scene": "C", "ids": ["R08", "H03"], "distance_m": 110.63606386741456, "event_type": "hvt_captured", "actor_id": "R08", "target_id": "H03", "detail": {"scene": "C", "distance_m": 110.63606386741456}}

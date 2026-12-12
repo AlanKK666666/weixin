@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "id": "three_scene_b_nominal_hold_3v2",
+  "name": "红方进攻：标称轨道保持 3v2（并行子场景B）",
+  "description": "H2在LVLH原点保持标称轨道；原周期运动另作扰动对照。",
+  "seed": 20260828,
+  "behavior": "nominal_hold",
+  "dt": 10.0,
+  "dt_integ": 1.0,
+  "max_steps": null,
+  "roles": {
+    "attackers": [
+      {
+        "id": "red_a1",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          -320.0,
+          2600.0,
+          180.0
+        ],
+        "velocity": [
+          0.08,
+          -0.2,
+          -0.02
+        ],
+        "fuel": 120.0
+      },
+      {
+        "id": "red_a2",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          0.0,
+          2850.0,
+          -150.0
+        ],
+        "velocity": [
+          0.0,
+          -0.24,
+          0.03
+        ],
+        "fuel": 120.0
+      },
+      {
+        "id": "red_a3",
+        "team": "red",
+        "role": "red_attacker",
+        "is_hvt": false,
+        "position": [
+          320.0,
+          2600.0,
+          90.0
+        ],
+        "velocity": [
+          -0.08,
+          -0.2,
+          -0.01
+        ],
+        "fuel": 120.0
+      }
+    ],
+    "defenders": [
+      {
+        "id": "blue_d1",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          -360.0,
+          650.0,
+          190.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fuel": 90.0
+      },
+      {
+        "id": "blue_d2",
+        "team": "blue",
+        "role": "blue_defender",
+        "is_hvt": false,
+        "position": [
+          360.0,
+          650.0,
+          -190.0
+        ],
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fuel": 90.0
+      }
+    ],
+    "hvt": {
+      "id": "blue_h2",
+      "team": "blue",
+      "role": "blue_hvt",
+      "is_hvt": true,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fuel": 100.0
+    }
+  },
+  "limits": {
+    "max_accel": 0.01,
+    "max_impulse": 0.1,
+    "capture_radius": 35.0,
+    "intercept_radius": 25.0,
+    "escape_radius": 9000.0,
+    "max_range": 12000.0,
+    "safety_distance": 120.0
+  },
+  "blue_defense_mode": "path_block"
+}

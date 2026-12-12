@@ -1,0 +1,25 @@
+{
+  "strategy": "encircle",
+  "seed": 101,
+  "frames": 346,
+  "time_s": 3460.0,
+  "source_snapshot_sha256": "48b883d4754942a552b1187837e133e3e64cbef91caa640554e112582eb56699",
+  "scene_outcomes": {
+    "A": "hvt_captured",
+    "B": "hvt_captured",
+    "C": "hvt_captured"
+  },
+  "terminal_reason": "all_hvt_captured",
+  "solver_calls": 434,
+  "action_verified_steps": 865,
+  "rule_takeover_steps": 0,
+  "execution_certified_steps": 865,
+  "events": {
+    "hvt_captured": 3,
+    "blue_intercept": 0,
+    "fuel_depleted": 0,
+    "pulse_clipped": 0
+  },
+  "raw_sha256": "0b654fa1b10331ea7d8dea5017e38580d8624d1e83d45532de6173af78315cd0",
+  "wall_clock_s": 711.2653630999994
+}

@@ -1,0 +1,42 @@
+{
+ "version": "disturbed_feedback_compare_v1_20261014",
+ "engineering_sigma_mps": 0.001,
+ "not_contract_requirement": true,
+ "defaults_unchanged": {"cell": "legacy_w0p5", "red_feedback_execution": "legacy_v1", "MidtermConfig.disturbance_dv_sigma_mps": 0.0},
+ "zero_disturbance_results_retained": true,
+ "gate": {
+  "ASB": true,
+  "S1_disturbance_in_propagation": true,
+  "S2_paired_execution": true,
+  "S3_independently_recomputable": true,
+  "S4_cost_feasibility": true,
+  "D5_still_failed_not_rewritten": true,
+  "D5b_still_post_hoc": true
+ },
+ "seed101_six_runs": {
+  "open_disturbed": {"captured_hvt": 9, "pure_optimization_captures": 9, "rule_takeover_steps": 0, "pulse_clips": 0, "wall_clock_s_sum": 1301.68, "fuel_sum_mps": 376.517},
+  "feedback_disturbed": {
+   "captured_hvt": 9, "pure_optimization_captures": 9, "rule_takeover_steps": 0, "pulse_clips": 0,
+   "wall_clock_s_sum": 1405.34, "fuel_sum_mps": 376.510,
+   "decisions_by_mode": {"replan_stage0_at_solve_state": 887, "local_feedback": 466, "exact_policy_evaluation": 413, "rule_takeover": 0},
+   "local_feedback_nonzero_correction": 466,
+   "max_feedback_correction_norm_mps": 0.008805,
+   "feedback_nash_claims": 0
+  },
+  "disturbance_sequence_mismatch_open_vs_fb": 0,
+  "capture_times_open_equals_fb": true
+ },
+ "honest_assessment": {
+  "disturbance_entered_propagation": true,
+  "pairing_fair": true,
+  "feedback_actions_independently_recomputable": true,
+  "feedback_showed_nonzero_corrections": true,
+  "capture_rate_fb_vs_open": "equal_9_of_9",
+  "fuel_fb_vs_open": "essentially_equal_delta_about_-0.007_mps_total",
+  "wall_clock_fb_vs_open": "about_+8_percent",
+  "no_clear_capture_or_fuel_advantage_at_this_sigma": true,
+  "multi_seed_robustness_claimed": false,
+  "feedback_nash_claimed": false
+ },
+ "closeout": "exploratory seed101 only; do not expand matrix; do not replace default; do not modify Word/PPT"
+}

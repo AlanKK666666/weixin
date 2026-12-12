@@ -1,0 +1,17 @@
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 10, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 20, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 30, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 40, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 50, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 60, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 70, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 80, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 90, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 100, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 110, "events": 0}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 120, "events": 1}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 130, "events": 1}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 140, "events": 2}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 150, "events": 2}
+{"progress": true, "strategy": "single_target_focus", "seed": 101, "backend": "admm_closed_loop", "cell": "stage_tgo_qv_floor_w0p05_disturbed_red_exact_v1", "frame_id": 160, "events": 2}
+{"done": "feedback_single_target_focus"}

@@ -1,0 +1,25 @@
+{
+  "strategy": "decoy_induction",
+  "seed": 101,
+  "frames": 197,
+  "time_s": 1970.0,
+  "source_snapshot_sha256": "48b883d4754942a552b1187837e133e3e64cbef91caa640554e112582eb56699",
+  "scene_outcomes": {
+    "A": "hvt_captured",
+    "B": "hvt_captured",
+    "C": "hvt_captured"
+  },
+  "terminal_reason": "all_hvt_captured",
+  "solver_calls": 242,
+  "action_verified_steps": 482,
+  "rule_takeover_steps": 0,
+  "execution_certified_steps": 482,
+  "events": {
+    "hvt_captured": 3,
+    "blue_intercept": 0,
+    "fuel_depleted": 0,
+    "pulse_clipped": 0
+  },
+  "raw_sha256": "b08010b6446a4b3c7ad769d2e28d89432bd8da9b73c7e0e5fbd8673196fb11be",
+  "wall_clock_s": 370.3213121000008
+}
