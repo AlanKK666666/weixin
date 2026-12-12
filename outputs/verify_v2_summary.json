@@ -1,0 +1,248 @@
+{
+  "mean_cw_vs_j2_dv_diff_pct": 0.019,
+  "cw_10v10_100cases": {
+    "OrbitalFormer-Best16": {
+      "mean_phi": 21.5122,
+      "opt_ratio_pct": 98.22,
+      "ns_rate_pct": 81.3,
+      "exact_ne_pct": 57.0,
+      "mean_time_ms": 4.292
+    },
+    "OrbitalFormer-Best16+Polish": {
+      "mean_phi": 21.8937,
+      "opt_ratio_pct": 99.96,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 10.814
+    },
+    "DA-Best5 (Oracle)": {
+      "mean_phi": 21.9023,
+      "opt_ratio_pct": 100.0,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 52.732
+    },
+    "DA (Single-Start)": {
+      "mean_phi": 21.574,
+      "opt_ratio_pct": 98.5,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 3.384
+    },
+    "Simulated Annealing": {
+      "mean_phi": 21.7328,
+      "opt_ratio_pct": 99.23,
+      "ns_rate_pct": 97.7,
+      "exact_ne_pct": 84.0,
+      "mean_time_ms": 13.599
+    },
+    "Greedy": {
+      "mean_phi": 21.5483,
+      "opt_ratio_pct": 98.38,
+      "ns_rate_pct": 93.9,
+      "exact_ne_pct": 66.0,
+      "mean_time_ms": 1.145
+    }
+  },
+  "two_body_j2_intercept": {
+    "OrbitalFormer-Best16": {
+      "mean_phi": 21.493,
+      "opt_ratio_pct": 98.14,
+      "ns_rate_pct": 81.88,
+      "exact_ne_pct": 43.75,
+      "mean_time_ms": 4.319
+    },
+    "OrbitalFormer-Best16+Polish": {
+      "mean_phi": 21.8891,
+      "opt_ratio_pct": 99.95,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 10.964
+    },
+    "DA-Best5 (Oracle)": {
+      "mean_phi": 21.9004,
+      "opt_ratio_pct": 100.0,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 52.278
+    },
+    "DA (Single-Start)": {
+      "mean_phi": 21.6253,
+      "opt_ratio_pct": 98.74,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 3.332
+    },
+    "Simulated Annealing": {
+      "mean_phi": 21.7153,
+      "opt_ratio_pct": 99.15,
+      "ns_rate_pct": 97.5,
+      "exact_ne_pct": 81.25,
+      "mean_time_ms": 14.005
+    },
+    "Greedy": {
+      "mean_phi": 21.6324,
+      "opt_ratio_pct": 98.78,
+      "ns_rate_pct": 92.5,
+      "exact_ne_pct": 62.5,
+      "mean_time_ms": 1.172
+    }
+  },
+  "two_body_j2_rendezvous": {
+    "OrbitalFormer-Best16": {
+      "mean_phi": 20.1803,
+      "opt_ratio_pct": 98.76,
+      "ns_rate_pct": 80.62,
+      "exact_ne_pct": 43.75,
+      "mean_time_ms": 4.576
+    },
+    "OrbitalFormer-Best16+Polish": {
+      "mean_phi": 20.4314,
+      "opt_ratio_pct": 99.99,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 11.677
+    },
+    "DA-Best5 (Oracle)": {
+      "mean_phi": 20.4343,
+      "opt_ratio_pct": 100.0,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 52.797
+    },
+    "DA (Single-Start)": {
+      "mean_phi": 20.0969,
+      "opt_ratio_pct": 98.35,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 3.619
+    },
+    "Simulated Annealing": {
+      "mean_phi": 20.2754,
+      "opt_ratio_pct": 99.22,
+      "ns_rate_pct": 96.88,
+      "exact_ne_pct": 87.5,
+      "mean_time_ms": 14.136
+    },
+    "Greedy": {
+      "mean_phi": 20.112,
+      "opt_ratio_pct": 98.42,
+      "ns_rate_pct": 91.25,
+      "exact_ne_pct": 62.5,
+      "mean_time_ms": 1.18
+    }
+  },
+  "zero_shot_7v10_attrition": {
+    "OrbitalFormer-Best16": {
+      "mean_phi": 16.9141,
+      "opt_ratio_pct": 98.87,
+      "ns_rate_pct": 84.57,
+      "exact_ne_pct": 56.0,
+      "mean_time_ms": 4.16
+    },
+    "OrbitalFormer-Best16+Polish": {
+      "mean_phi": 17.1055,
+      "opt_ratio_pct": 99.99,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 7.105
+    },
+    "DA-Best5 (Oracle)": {
+      "mean_phi": 17.1077,
+      "opt_ratio_pct": 100.0,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 22.028
+    },
+    "DA (Single-Start)": {
+      "mean_phi": 16.9343,
+      "opt_ratio_pct": 98.99,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 1.652
+    },
+    "Simulated Annealing": {
+      "mean_phi": 17.0244,
+      "opt_ratio_pct": 99.51,
+      "ns_rate_pct": 98.29,
+      "exact_ne_pct": 88.0,
+      "mean_time_ms": 12.572
+    },
+    "Greedy": {
+      "mean_phi": 16.8674,
+      "opt_ratio_pct": 98.6,
+      "ns_rate_pct": 91.43,
+      "exact_ne_pct": 60.0,
+      "mean_time_ms": 0.559
+    }
+  },
+  "zero_shot_18v18_scaleup": {
+    "OrbitalFormer-Best16": {
+      "mean_phi": 37.3678,
+      "opt_ratio_pct": 97.14,
+      "ns_rate_pct": 38.06,
+      "exact_ne_pct": 10.0,
+      "mean_time_ms": 4.59
+    },
+    "OrbitalFormer-Best16+Polish": {
+      "mean_phi": 38.454,
+      "opt_ratio_pct": 99.96,
+      "ns_rate_pct": 99.72,
+      "exact_ne_pct": 95.0,
+      "mean_time_ms": 34.961
+    },
+    "DA-Best5 (Oracle)": {
+      "mean_phi": 38.4689,
+      "opt_ratio_pct": 100.0,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 249.491
+    },
+    "DA (Single-Start)": {
+      "mean_phi": 37.9303,
+      "opt_ratio_pct": 98.6,
+      "ns_rate_pct": 100.0,
+      "exact_ne_pct": 100.0,
+      "mean_time_ms": 12.382
+    },
+    "Simulated Annealing": {
+      "mean_phi": 37.8663,
+      "opt_ratio_pct": 98.43,
+      "ns_rate_pct": 87.5,
+      "exact_ne_pct": 30.0,
+      "mean_time_ms": 16.258
+    },
+    "Greedy": {
+      "mean_phi": 37.6214,
+      "opt_ratio_pct": 97.8,
+      "ns_rate_pct": 87.22,
+      "exact_ne_pct": 20.0,
+      "mean_time_ms": 4.508
+    }
+  },
+  "song_10v10_j2_global": {
+    "best16_phi": 17.6147,
+    "best16_ns_pct": 100.0,
+    "polish_phi": 17.6147,
+    "polish_moves": 0,
+    "oracle_phi": 17.6147,
+    "groups": {
+      "H01": [
+        "R01",
+        "R02",
+        "R03"
+      ],
+      "H02": [
+        "R04",
+        "R05",
+        "R06",
+        "R07"
+      ],
+      "H03": [
+        "R08",
+        "R09",
+        "R10"
+      ]
+    }
+  }
+}
